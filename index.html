@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>fig-ur — Privacy Policy</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fdfbfa;
+    --surface: #ffffff;
+    --text: #2a1d22;
+    --text-muted: #6b5960;
+    --accent: #7a2f52;
+    --border: #e8dee2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1418;
+      --surface: #221a1f;
+      --text: #f2e9ec;
+      --text-muted: #b9a7ae;
+      --accent: #e8a9c9;
+      --border: #362a30;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  header {
+    margin-bottom: 40px;
+  }
+  header h1 {
+    font-size: 1.75rem;
+    margin: 0 0 6px;
+    color: var(--accent);
+  }
+  header p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+  }
+  section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px 28px;
+    margin-bottom: 16px;
+  }
+  section h2 {
+    font-size: 1.05rem;
+    margin: 0 0 10px;
+    color: var(--text);
+  }
+  section p {
+    margin: 0 0 12px;
+    color: var(--text-muted);
+    font-size: 0.98rem;
+  }
+  section p:last-child {
+    margin-bottom: 0;
+  }
+  .intro p {
+    color: var(--text);
+  }
+  footer {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    margin-top: 32px;
+  }
+  a {
+    color: var(--accent);
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p>fig-ur — grocery spending tracker</p>
+    </header>
+
+    <section class="intro">
+      <p>fig-ur is designed around a simple principle: your grocery spending is your business. This policy explains exactly what the app does and doesn't do with your information.</p>
+      <p>In short — fig-ur does not collect, transmit, sell, or share any of your data with anyone, including the developer. Everything stays on your device.</p>
+    </section>
+
+    <section>
+      <h2>Information You Provide</h2>
+      <p>fig-ur stores whatever you choose to enter: item names, brands, prices, quantities, categories, store names, receipt notes and tags, and an optional city/state you type in yourself. Location is never collected automatically — fig-ur does not use GPS or any location service, only text you enter by hand.</p>
+    </section>
+
+    <section>
+      <h2>Receipt Scanning &amp; On-Device AI</h2>
+      <p>When you scan a receipt, fig-ur uses your camera to capture a photo and Apple's Vision framework to read the text — entirely on your device. On supported devices, Apple's on-device Foundation Models (Apple Intelligence) helps extract the store name, date, and items from that text, also processed entirely on your device. None of this — the photo, the extracted text, or the results — is ever sent to Apple's servers, the developer, or anyone else. The photo itself is only held temporarily while you review the scan and is not saved once you confirm or discard it.</p>
+    </section>
+
+    <section>
+      <h2>Where Your Data Is Stored</h2>
+      <p>All of your data lives in a local database on your device (Core Data, backed by SQLite). fig-ur has no server, no account system, and makes no network requests of any kind — the app works entirely offline. Nothing you enter is ever transmitted anywhere.</p>
+    </section>
+
+    <section>
+      <h2>No Ads, Analytics, or Third-Party Tracking</h2>
+      <p>fig-ur contains no advertising, no analytics SDKs, no crash reporters, and no third-party libraries of any kind. There are no trackers of any kind, and nothing about your usage of the app is collected or observed by anyone.</p>
+    </section>
+
+    <section>
+      <h2>Exporting &amp; Backing Up Your Data</h2>
+      <p>If you use the "Export All Data" or "Restore from Backup" features in Settings, that data is a CSV file that goes exactly where you choose to send it (for example, saving to Files, iCloud Drive, AirDrop, or email) using iOS's standard share sheet. The developer never receives a copy — you are always in full control of that file.</p>
+    </section>
+
+    <section>
+      <h2>Deleting Your Data</h2>
+      <p>You can delete individual items or receipts at any time, or use "Clear All Data" in Settings to erase everything at once. Because all data is stored only on your device, uninstalling fig-ur permanently removes it — there is no copy stored anywhere else to delete.</p>
+    </section>
+
+    <section>
+      <h2>Children's Privacy</h2>
+      <p>fig-ur is not directed at children under 13, and does not knowingly collect information from anyone, of any age — the app simply doesn't collect or transmit data at all.</p>
+    </section>
+
+    <section>
+      <h2>Changes to This Policy</h2>
+      <p>If this policy is ever updated — for example, if a future feature changes how data is handled — the changes will be reflected here with an updated date below.</p>
+      <p><strong>Last updated: August 2026</strong></p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions about this policy? Reach out at <a href="mailto:ttbb.support@gmail.com">ttbb.support@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      &copy; 2026 fig-ur
+    </footer>
+  </div>
+</body>
+</html>
